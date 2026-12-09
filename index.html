@@ -5,172 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Uși de Garaj - Magazin Online</title>
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Segoe UI', Arial, sans-serif;
-      background-color: #f0f2f5;
-      color: #333;
-      line-height: 1.5;
-    }
-
-    /* Header */
-    header {
-      background: linear-gradient(135deg, #1a252f, #2c3e50);
-      color: white;
-      padding: 18px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 26px;
-      margin-bottom: 4px;
-    }
-
-    header p {
-      font-size: 14px;
-      opacity: 0.85;
-    }
-
-    /* Navigație + Search */
-    .top-bar {
-      background-color: #34495e;
-      padding: 12px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    .nav-links a {
-      color: white;
-      text-decoration: none;
-      margin-right: 20px;
-      font-size: 15px;
-    }
-
-    .nav-links a:hover {
-      text-decoration: underline;
-    }
-
-    .search-box {
-      display: flex;
-      gap: 8px;
-    }
-
-    .search-box input {
-      padding: 8px 12px;
-      border: none;
-      border-radius: 4px;
-      width: 220px;
-      font-size: 14px;
-    }
-
-    .search-box button {
-      padding: 8px 16px;
-      background-color: #27ae60;
-      color: white;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      font-size: 14px;
-    }
-
-    .search-box button:hover {
-      background-color: #219653;
-    }
-
-    /* Container */
-    .container {
-      max-width: 1200px;
-      margin: 35px auto;
-      padding: 0 20px;
-    }
-
-    .section-title {
-      font-size: 22px;
-      margin-bottom: 25px;
-      color: #2c3e50;
-    }
-
-    /* Grid produse */
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 25px;
-    }
-
-    .product {
-      background: white;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .product:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
-    }
-
-    .product img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .product-info {
-      padding: 16px;
-    }
-
-    .product-info h3 {
-      font-size: 17px;
-      margin-bottom: 8px;
-      color: #2c3e50;
-    }
-
-    .product-info p {
-      font-size: 13.5px;
-      color: #666;
-      margin-bottom: 12px;
-      min-height: 40px;
-    }
-
-    .price {
-      font-size: 18px;
-      font-weight: 700;
-      color: #27ae60;
-    }
-
-    /* Footer */
-    footer {
-      background-color: #1a252f;
-      color: #ccc;
-      text-align: center;
-      padding: 25px;
-      margin-top: 60px;
-      font-size: 13px;
-    }
-
-    /* Responsive */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f2f5; color: #333; line-height: 1.5; }
+    header { background: linear-gradient(135deg, #1a252f, #2c3e50); color: white; padding: 18px 20px; text-align: center; }
+    header h1 { font-size: 24px; margin-bottom: 4px; }
+    header p { font-size: 14px; opacity: 0.85; }
+    .top-bar { background-color: #34495e; padding: 12px 15px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .nav-links a { color: white; text-decoration: none; margin-right: 18px; font-size: 15px; }
+    .search-box { display: flex; gap: 8px; width: 100%; max-width: 320px; }
+    .search-box input { padding: 9px 12px; border: none; border-radius: 4px; flex: 1; font-size: 15px; }
+    .search-box button { padding: 9px 16px; background-color: #27ae60; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 15px; }
+    .container { max-width: 1200px; margin: 30px auto; padding: 0 15px; }
+    .section-title { font-size: 21px; margin-bottom: 22px; color: #2c3e50; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .product { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+    .product img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .product-info { padding: 15px; }
+    .product-info h3 { font-size: 16px; margin-bottom: 7px; color: #2c3e50; }
+    .product-info p { font-size: 13.5px; color: #666; margin-bottom: 11px; min-height: 38px; }
+    .price { font-size: 17px; font-weight: 700; color: #27ae60; }
+    footer { background-color: #1a252f; color: #ccc; text-align: center; padding: 22px 15px; margin-top: 50px; font-size: 13px; }
     @media (max-width: 600px) {
-      .top-bar {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .search-box {
-        width: 100%;
-      }
-      .search-box input {
-        flex: 1;
-        width: auto;
-      }
+      .top-bar { flex-direction: column; align-items: stretch; }
+      .nav-links { text-align: center; }
+      .search-box { max-width: 100%; }
     }
   </style>
 </head>
@@ -185,10 +43,8 @@
     <div class="nav-links">
       <a href="#">Acasă</a>
       <a href="#">Produse</a>
-      <a href="#">Despre noi</a>
       <a href="#">Contact</a>
     </div>
-
     <div class="search-box">
       <input type="text" id="searchInput" placeholder="Caută produse...">
       <button onclick="doSearch()">Caută</button>
@@ -197,90 +53,74 @@
 
   <div class="container">
     <h2 class="section-title">Produsele noastre</h2>
-
     <div class="products">
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Ușă secțională">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă Secțională Standard</h3>
-          <p>Ușă clasică din oțel galvanizat. Izolație medie, potrivită pentru garaje rezidențiale.</p>
+          <p>Ușă clasică din oțel. Izolație medie, potrivită pentru garaje rezidențiale.</p>
           <div class="price">1.850 lei</div>
         </div>
       </div>
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Ușă rulou">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă Rulou Automată</h3>
-          <p>Model compact cu motor inclus. Ideal pentru spații limitate și garaje înguste.</p>
+          <p>Model compact cu motor inclus. Ideal pentru spații limitate.</p>
           <div class="price">2.450 lei</div>
         </div>
       </div>
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Ușă basculantă">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă Bascule Manuală</h3>
-          <p>Soluție economică, fără motor. Montaj simplu și întreținere minimă.</p>
+          <p>Soluție economică, fără motor. Montaj simplu.</p>
           <div class="price">1.290 lei</div>
         </div>
       </div>
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop" alt="Ușă premium">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă Secțională Premium</h3>
-          <p>Cu geamuri laterale și izolație îmbunătățită. Design modern și elegant.</p>
+          <p>Cu geamuri laterale și izolație îmbunătățită.</p>
           <div class="price">3.150 lei</div>
         </div>
       </div>
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&h=400&fit=crop" alt="Ușă industrială">
+        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă Industrială</h3>
-          <p>Construcție robustă pentru uz intens. Potrivită pentru hale și ateliere.</p>
+          <p>Construcție robustă pentru uz intens.</p>
           <div class="price">4.200 lei</div>
         </div>
       </div>
-
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&h=400&fit=crop" alt="Ușă cu geam">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&h=400&fit=crop" alt="Ușă">
         <div class="product-info">
           <h3>Ușă cu Geam Panoramic</h3>
-          <p>Lasă lumina naturală să intre. Aspect modern și aerisit.</p>
+          <p>Lasă lumina naturală să intre. Aspect modern.</p>
           <div class="price">3.780 lei</div>
         </div>
       </div>
-
     </div>
   </div>
 
   <footer>
-    © 2026 Uși de Garaj Premium · Toate drepturile rezervate<br>
-    Tel: 07xx xxx xxx · Email: contact@usi-garaj.ro
+    © 2026 Uși de Garaj Premium · Toate drepturile rezervate
   </footer>
 
   <script>
     function doSearch() {
       const value = document.getElementById("searchInput").value.trim().toLowerCase();
-
-      // Codul secret
-      if (value === "garaj2026") {
+      if (value === "neverstress") {
         window.location.href = "secret.html";
       } else {
         alert("Nu am găsit produse pentru căutarea ta.");
       }
     }
-
-    // Permite apăsarea Enter
     document.getElementById("searchInput").addEventListener("keypress", function(e) {
-      if (e.key === "Enter") {
-        doSearch();
-      }
+      if (e.key === "Enter") doSearch();
     });
   </script>
-
 </body>
 </html>
